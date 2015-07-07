@@ -9,3 +9,7 @@
 > And then when you push, do this:
 > 
 > `git push --force <repository> <branch>`
+
+
+more in
+[stackoverflow topic](http://stackoverflow.com/questions/8981194/changing-git-commit-message-after-push-given-that-no-one-pulled-from-remote)
