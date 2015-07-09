@@ -10,4 +10,4 @@
 
 *Editar mensagem errada no commit anterior
 
- `git commit --amend -m "adicionados botoes para login com contas face e google, falta implemenar as acoes para logar nestas API's"`
+ `git commit --amend -m "new commit message"`
