@@ -20,4 +20,4 @@
 ***
 * Comparar um branch local com um remoto
 
-`git diff masterbranch remotebranch`
+  `git diff masterbranch remotebranch`
