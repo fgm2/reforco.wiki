@@ -4,6 +4,6 @@
 
   `git clean -fd`
 
-* push into a new branch
+* push your local repo into a new branch
 
   `git push origin master:new-branch-name`
