@@ -6,4 +6,4 @@
 
 * push into a new branch
 
- `git push origin master:modal-login`
+ `git push origin master:new-branch-name
