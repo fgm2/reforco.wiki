@@ -8,6 +8,6 @@
 
   `git push origin master:new-branch-name`
 
-*Editar mensagem errada no commit anterior
+* Editar mensagem errada no commit anterior
 
  `git commit --amend -m "new commit message"`
