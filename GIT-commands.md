@@ -10,4 +10,6 @@
 
 * Editar mensagem errada no commit anterior
 
- `git commit --amend -m "new commit message"`
+  `git commit --amend -m "new commit message"`
+
+  `git push origin branch-dest`
