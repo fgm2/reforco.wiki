@@ -14,10 +14,18 @@
 
 * Editar mensagem errada no commit anterior
 
-  `git commit --amend -m "new commit message"`
+  > `git commit --amend -m "new commit message"`
 
-  `git push origin branch-dest`
+  > `git push origin branch-dest`
 ***
 * Comparar um branch local com um remoto
 
   `git diff masterbranch remotebranch`
+
+* Deletar ultimo commit local
+
+  > Veja o ID do ultimo commit com `git reset --hard`
+
+  > Depois remova ele com o comando
+
+  > `git reset --hard HEAD~ID`
