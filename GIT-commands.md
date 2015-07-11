@@ -8,7 +8,7 @@
 
 * push your local repo into a new branch
 
-  `git push origin master:new-branch-name`
+  `git push origin branch-base-name:new-branch-name`
 ***
 
 
